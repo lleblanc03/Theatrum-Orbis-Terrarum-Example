@@ -3,7 +3,7 @@
   "documentName": "Theatrum Orbis Terrarum Example",
   "iiifManifest": "/Theatrum-Orbis-Terrarum-Example/TheatrumOrbisTerrarum.xml/iiif/manifest.json",
   "transcriptionTypes": {
-    "Transcription": "TEI",
+    "TEI": "TEI",
     "FirstPass": "FirstPass"
   },
   "viewerUrl": "/Theatrum-Orbis-Terrarum-Example"
