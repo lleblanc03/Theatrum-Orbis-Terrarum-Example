@@ -1,9 +1,10 @@
 {
   "id": "ec",
-  "documentName": "<DOCUMENT_NAME>",
-  "iiifManifest": "/<BASE_DIR>/<DOCUMENT_ID>/iiif/manifest.json",
+  "documentName": "Theatrum Orbis Terrarum Example",
+  "iiifManifest": "/Theatrum-Orbis-Terrarum-Example/TheatrumOrbisTerrarum.xml/iiif/manifest.json",
   "transcriptionTypes": {
-    "transcription": "Transcription"
+    "Transcription": "TEI",
+    "FirstPass": "FirstPass"
   },
-  "viewerUrl": "/<BASE_DIR>"
+  "viewerUrl": "/Theatrum-Orbis-Terrarum-Example"
 }
