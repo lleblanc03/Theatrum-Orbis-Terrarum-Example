@@ -1,7 +1,7 @@
 {
   "id": "ec",
   "documentName": "Theatrum Orbis Terrarum Example",
-  "iiifManifest": "/Theatrum-Orbis-Terrarum-Example/TheatrumOrbisTerrarum.xml/iiif/manifest.json",
+  "iiifManifest": "/Theatrum-Orbis-Terrarum-Example/TheatrumOrbisTerrarum/iiif/manifest.json",
   "transcriptionTypes": {
     "TEI": "TEI",
     "FirstPass": "FirstPass"
