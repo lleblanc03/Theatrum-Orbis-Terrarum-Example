@@ -815,10 +815,19 @@
     <ab>
         <figure rend="middle-top">
             <figDesc xml:lang="la">
-                <lb /><persName ref="#ORTE1">ABRAHAMI ORTELI </persName> <placeName ref="#antwerp">ANTVERP</placeName>.
+                <lb /><persName ref="#ORTE1">ABRAHAMI ORTELI </persName> 
+                <ref target="#note-orteli">
+                    <hi rend="superscript">*</hi>
+                </ref>
+                <placeName ref="#antwerp">ANTVERP</placeName>.
                 <lb />GEOGRAPHI REGII.
             </figDesc>
         </figure>
+        <note type="editorial" xml:id="note-orteli">
+            Abraham Ortelius (1527–1598) was a Flemish
+            cartographer best known for creating
+            Theatrum Orbis Terrarum.
+        </note>
     </ab>
     <ab>
         <figure rend="middle-top">
