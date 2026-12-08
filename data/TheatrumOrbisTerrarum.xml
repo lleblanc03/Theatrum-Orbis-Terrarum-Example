@@ -815,10 +815,7 @@
     <ab>
         <figure rend="middle-top">
             <figDesc xml:lang="la">
-                <lb /><persName ref="#ORTE1">ABRAHAMI ORTELI </persName> 
-                <ref target="#note-orteli">
-                    <hi rend="superscript">*</hi>
-                </ref>
+                <persName ref="#ORTE1">ABRAHAMI ORTELI<ref target="#note-orteli"><hi rend="superscript">*</hi></ref></persName>
                 <placeName ref="#antwerp">ANTVERP</placeName>.
                 <lb />GEOGRAPHI REGII.
             </figDesc>
