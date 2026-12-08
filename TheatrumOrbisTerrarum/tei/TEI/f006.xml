@@ -3,7 +3,7 @@
         <figure rend="middle-top">
             <figDesc xml:lang="la">
                 <head>
-                    <persName ref="#ortelius">ABRAHAMI ORTELII</persName>
+                    <persName ref="#ORTE1">ABRAHAMI ORTELII</persName>
                 </head>
                 <lb/>QVEM VRBS VRBIVM <placeName ref="#antwerp">ANTVERPIA</placeName> EDITIT,
                 <lb/>REX REGVM <persName ref="#philipII">PHILLIPVS</persName> GEOGRAPHVM HABVIT,
