@@ -1,11 +1,10 @@
 <text xmlns="http://www.tei-c.org/ns/1.0" xml:id="TEI"><body><div><pb facs="#f000"/>
+<ab>
 <lb/>Printed by <persName ref="#NORT1">John Norton</persName>
 <note type="editorial" xml:id="note-norton">
     John Norton was a London bookseller associated
     with the 1606 English edition of Ortelius's atlas.
 </note>
-<ab>
-
 </ab>
 <!--
 <pb facs="#f001" />
