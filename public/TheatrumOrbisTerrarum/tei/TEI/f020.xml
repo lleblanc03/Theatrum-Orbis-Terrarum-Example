@@ -31,7 +31,7 @@
 <hi rend="italic">ilands in the</hi> 
 <placeName ref="#germanOcean">Germane ocean</placeName>, 
 <hi rend="italic">as</hi> 
-<persName ref="#pliny">Pliny</persName>
+<persName ref="#PLIN1">Pliny</persName>
 <lb/>
 <hi rend="italic">hathtaught: nor in</hi> 
 <placeName ref="#bannonia">Bannonia</placeName> 
@@ -115,7 +115,7 @@ taries
 <lb/>
 and 
 <hi rend="italic">was so called, or who first gave it that name, I thinke</hi> 
-<persName ref="#herodotus">Herodotius</persName> 
+<persName ref="#HERO1">Herodotius</persName> 
 <hi rend="italic">saith, there is no man vnder heauen doth certainly know or can vpon any probabilitie</hi>
 <lb/>
 gesse, 
@@ -155,7 +155,7 @@ Chronicle
 <hi rend="italic">but into</hi> 
 <placeName ref="#asia">Asia</placeName>, 
 <hi rend="italic">as</hi> 
-<persName ref="#herodotus">Herodotus</persName> 
+<persName ref="#HERO1">Herodotus</persName> 
 <hi rend="italic">hath left recorded. But what is that to</hi> 
 <placeName ref="#europe">Europe</placeName> 
 <hi rend="italic">this part of the world? One might easilier beleeue it to haue been so</hi>
@@ -241,7 +241,7 @@ item
 <persName ref="#josephus">Iosephus</persName> 
 <hi rend="italic">writeth.</hi> 
 <lb/>
-<persName ref="#ptolemy">Ptolemey</persName> 
+<persName ref="#PTOL1">Ptolemey</persName> 
 <hi rend="italic">in the second booke of his</hi> 
 <placeName ref="#quadripartite">Quadripartite</placeName>, 
 <hi rend="italic">in my opinion much more truly, writeth that it was sometime called by a common name,</hi> 
@@ -258,11 +258,11 @@ ly
 <hi rend="italic">toward the West, and beyond Hercules pillars are the</hi> 
 <note type="group of people">Celt<note type="letter">ae</note></note> 
 <hi rend="italic">as</hi> 
-<persName ref="#herodotus">Herodotus</persName> 
+<persName ref="#HERO1">Herodotus</persName> 
 <hi rend="italic">affirmeth. Item, about the riuer</hi> 
 <placeName ref="#baetis">B<note type="letter">ae</note>tis</placeName>, 
 <hi rend="italic">as</hi> 
-<persName ref="#strabo">Strabo</persName> 
+<persName ref="#STRA1">Strabo</persName> 
 <hi rend="italic">auoucheth, the</hi>
 <lb/>
 <unclear><note type="group of people">Celtici Pre<note type="letter">ae</note>samarci</note></unclear>, 
@@ -271,7 +271,7 @@ ly
 <hi rend="italic">and others otherwise named</hi> 
 <unclear><note type="group of people">Nerij</note></unclear> 
 <hi rend="italic">as</hi> 
-<persName ref="#pliny">Pliny</persName> 
+<persName ref="#PLIN1">Pliny</persName> 
 <hi rend="italic">saith:</hi> 
 <persName ref="#dion">Dion</persName> 
 <hi rend="italic">and</hi> 
@@ -284,7 +284,7 @@ ly
 <note type="group of people">Astures</note> 
 <hi rend="italic">are the same with the</hi> 
 <note type="group of people">Celt<note type="letter">ae</note></note>: 
-<persName ref="#pliny">Pliny</persName> 
+<persName ref="#PLIN1">Pliny</persName> 
 <hi rend="italic">nameth the city</hi> 
 <placeName ref="#celticaCity">Celtica</placeName>, 
 <hi rend="italic">in the prouince</hi> 
@@ -339,7 +339,7 @@ ents
 <hi rend="italic">(that is, the</hi> 
 <placeName ref="#hadriatic">Hadriaticke</placeName>), 
 <hi rend="italic">which also</hi> 
-<persName ref="#strabo">Strabo</persName> 
+<persName ref="#STRA1">Strabo</persName> 
 <hi rend="italic">doth auerre.</hi>
 <lb/>
 <persName ref="#siliusItalicus">Silius Italicus</persName> 
@@ -360,7 +360,7 @@ ents
 <hi rend="italic">neere the mouth of the riuer</hi> 
 <placeName ref="#donaw">Donaw</placeName>: 
 <hi rend="italic">as also</hi> 
-<persName ref="#strabo">Strabo</persName> 
+<persName ref="#STRA1">Strabo</persName> 
 <hi rend="italic">in</hi> 
 <placeName ref="#moesia">M<note type="letter">oe</note>sia</placeName>. 
 <hi rend="italic">The same author writeth,</hi>
@@ -374,7 +374,7 @@ ents
 <hi rend="italic">Who also placeth them vpon the riuer</hi> 
 <placeName ref="#borysthenes">Borysthenes</placeName>. 
 <hi rend="italic">Moreouer</hi> 
-<persName ref="#aristotle">Aristotle</persName> 
+<persName ref="#ARIS1">Aristotle</persName> 
 <hi rend="italic">in his booke</hi> 
 <placeName ref="#deMundo">De mundo</placeName>,
 <lb/>
@@ -383,13 +383,13 @@ ents
 <hi rend="italic">with the</hi> 
 <note type="group of people">Scythians</note>. 
 <hi rend="italic">Heere hence the same</hi> 
-<persName ref="#strabo">Strabo</persName> 
+<persName ref="#STRA1">Strabo</persName> 
 <hi rend="italic">and</hi> 
-<persName ref="#plutarch">Plutarch</persName> 
+<persName ref="#PLUT1">Plutarch</persName> 
 <hi rend="italic">do make their</hi> 
 <note type="group of people">Celtoscyth<note type="letter">ae</note></note>. 
 <hi rend="italic">In</hi> 
-<persName ref="#plutarch">Plutarch</persName>, 
+<persName ref="#PLUT1">Plutarch</persName>, 
 <hi rend="italic">in the life of</hi> 
 <persName ref="#camilus">Camilus</persName>,
 <lb/>
@@ -403,7 +403,7 @@ ents
 <placeName ref="#riphaeanMontes">Riph<note type="letter">ae</note>an mountains</placeName>. 
 <lb/>
 <hi rend="italic">Againe out of the forenamed</hi> 
-<persName ref="#strabo">Strabo</persName> 
+<persName ref="#STRA1">Strabo</persName> 
 <hi rend="italic">I learne that the nations dwelling Northward were in his time called</hi> 
 <unclear><note type="group of people">Calt<note type="letter">ae</note></note></unclear>. 
 <hi rend="italic">The which also their ancient lan-</hi>
@@ -419,7 +419,7 @@ guage,
 <placeName ref="#groenland">Groenland</placeName>, 
 <placeName ref="#friesland">Friesland</placeName> 
 <hi rend="italic">and others in this ocean.</hi> 
-<persName ref="#plutarch">Plutarke</persName> 
+<persName ref="#PLUT1">Plutarke</persName> 
 <hi rend="italic">in</hi> 
 <persName ref="#marius">Marius</persName> 
 <hi rend="italic">wri-</hi>
@@ -448,7 +448,7 @@ POSSESSE ALL
 <hi rend="italic">Which indeed is that which</hi> 
 <persName ref="#ephorus">Ephorus</persName> 
 <hi rend="italic">in</hi> 
-<persName ref="#strabo">Strabo</persName> 
+<persName ref="#STRA1">Strabo</persName> 
 <hi rend="italic">did see so many years since: when as he diuiding all the world into 4. quar-</hi>
 <lb/>
 ters, 
@@ -687,7 +687,7 @@ lesse
 <lb/>
 which 
 <hi rend="italic">before I do altogether leaue, I will adioyne out of</hi> 
-<persName ref="#herodotus">Herodotus</persName> 
+<persName ref="#HERO1">Herodotus</persName> 
 <hi rend="italic">in his</hi> 
 <persName ref="#polymnia">Polymnia</persName>, 
 <hi rend="italic">the words of</hi> 

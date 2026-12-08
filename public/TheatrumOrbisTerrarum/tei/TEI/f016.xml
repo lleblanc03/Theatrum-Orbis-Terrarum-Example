@@ -36,17 +36,17 @@
     <lb/>
 </ab>
 <p rend="left-bottom">
-   <persName ref="#ptolemy">PTOLEMEY</persName> 
+   <persName ref="#PTOL1">PTOLEMEY</persName> 
     <placeName ref="#alexandria">ALEXANDRIA.</placeName>
     <lb/>    
-    <persName ref="#pliny">CAIVS PLINIVS</persName> 2, 3, 4, 5, and 6 books of his Natural history.
+    <persName ref="#PLIN1">CAIVS PLINIVS</persName> 2, 3, 4, 5, and 6 books of his Natural history.
     <lb/>
-    <persName ref="#aristotle">ARISTOTELES</persName>
+    <persName ref="#ARIS1">ARISTOTELES</persName>
     <foreign xml:lang="la">DE MVNDO</foreign>
     written and dedicated to 
     <hi rend="italic"><persName ref="#alexanderTheGreat">Alexander the Great</persName></hi>.
     <lb/>
-    <persName ref="#strabo">STRABO</persName> in 17. books.
+    <persName ref="#STRA1">STRABO</persName> in 17. books.
     <lb/>
     <persName ref="#solinus">SOLINVS POLYHISTO<supplied reason="unclear">R</supplied></persName>.
     <lb/>
@@ -58,7 +58,7 @@
     <lb/>
     <persName ref="#apuleius">APVLEIVS</persName> in his booke of the World.
     <lb/>
-    <persName ref="#diodorus">DIODORVS SICVLVS</persName> in his fiue former books.
+    <persName ref="#DIOD1">DIODORVS SICVLVS</persName> in his fiue former books.
     <lb/>
     <persName ref="#martianusCapella">MARTIANVS CAPELLA</persName>.
     <lb/>
@@ -117,7 +117,7 @@
     <persName ref="#joachimVadian">IOACHIM VADIAN</persName>.
     <lb/>
     <persName ref="#petrusJoannesOlivarius">PETRVS IOANNES OLIVARIVS</persName> vpon 
-    <hi rend="italic"><persName ref="#mela">Mela</persName></hi>.
+    <hi rend="italic"><persName ref="#MELA1">Mela</persName></hi>.
     <lb/>
     <persName ref="#laurentivusCorvinus">LAVRENTIVS CORVINVS NOVOF</persName>.
     <lb/>

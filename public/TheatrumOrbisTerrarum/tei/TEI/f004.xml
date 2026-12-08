@@ -15,7 +15,7 @@
     <ab>
         <figure rend="middle-top">
             <figDesc xml:lang="la">
-                <lb/><persName ref="#ortelius">ABRAHAMI ORTELI </persName> <placeName ref="#antwerp">ANTVERP</placeName>.
+                <lb/><persName ref="#ORTE1">ABRAHAMI ORTELI </persName> <placeName ref="#antwerp">ANTVERP</placeName>.
                 <lb/>GEOGRAPHI REGII.
             </figDesc>
         </figure>
@@ -24,7 +24,7 @@
         <figure rend="middle-top">
             <lb/>THE THEATRE OF THE WHOLE
             <lb/>WORLD: SET FORTH BY THAT
-            <lb/><hi rend="italic">Excellent Geographer <persName ref="#ortelius">Abraham Ortelius</persName>.</hi>
+            <lb/><hi rend="italic">Excellent Geographer <persName ref="#ORTE1">Abraham Ortelius</persName>.</hi>
         </figure>
     </ab>
     <ab>

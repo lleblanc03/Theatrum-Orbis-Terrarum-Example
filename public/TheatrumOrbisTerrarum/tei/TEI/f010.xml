@@ -4,12 +4,12 @@
         <figure rend="middle-top">
         <figDesc>
             <head>
-                <persName ref="#ortelius">
+                <persName ref="#ORTE1">
                     <lb/>Abraham Orte-
                 </persName>
             </head>
         </figDesc>
-            <lb/><fw type="header" place="top"><persName ref="#ortelius">lius</persName> Citizen of <placeName ref="#antwerp">Ant-</placeName></fw>
+            <lb/><fw type="header" place="top"><persName ref="#ORTE1">lius</persName> Citizen of <placeName ref="#antwerp">Ant-</placeName></fw>
             <lb/><fw type="header" place="top"><placeName ref="#antwerp">-werpe</placeName>,and Geographer to Philip the</fw>
             <lb/><fw type="header" place="top">second, King of<placeName ref="#spain"> Spaine</placeName>, to the cour-</fw>
             <lb/><fw type="header" place="top">teous Reader.</fw></figure>
