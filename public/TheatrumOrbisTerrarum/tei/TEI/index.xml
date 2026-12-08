@@ -83,12 +83,6 @@
             <lb/>Printed by <persName ref="#johnNorton">IOHN NORTON</persName>; Printer to the Kings most excellent Maiestie in 
             <lb/>Hebrew, Greeke, and Latine. <date when="1606">1606</date>.
         </figure>
-
-        <lb/>Printed by <persName ref="#NORT1">John Norton</persName>
-        <note type="editorial" xml:id="note-norton">
-        John Norton was a London bookseller associated
-        with the 1606 English edition of Ortelius's atlas.
-        </note>
     </ab>
 
 <pb facs="#f005"/>
